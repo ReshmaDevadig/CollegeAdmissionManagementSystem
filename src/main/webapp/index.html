@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>College Admission System</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body styling */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a3c, #ffc66b);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Main container */
+        .container {
+            background-color: #fff2e6;
+            padding: 50px 40px;
+            border-radius: 15px;
+            box-shadow: 0 6px 25px rgba(255, 165, 0, 0.4);
+            text-align: center;
+        }
+
+        /* Heading */
+        h1 {
+            color: #ff6600;
+            margin-bottom: 40px;
+            font-size: 36px;
+        }
+
+        /* Buttons container */
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Buttons */
+        a.btn {
+            display: block;
+            background-color: #ff6600;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: all 0.3s;
+        }
+
+        a.btn:hover {
+            background-color: #ff8533;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 165, 0, 0.4);
+        }
+
+        /* Responsive */
+        @media (max-width: 500px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            a.btn {
+                font-size: 16px;
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 College Admission System</h1>
+
+    <div class="button-container">
+        <a href="register.html" class="btn">Register Student</a>
+        <a href="viewStudents" class="btn">View Students</a>
+        <a href="addCourse.html" class="btn">Add Course</a>
+        <a href="viewCourses" class="btn">View Courses</a>
+        <a href="generateAdmissions" class="btn">Generate Admission</a>
+        <a href="viewAdmissions" class="btn">View Merit List</a>
+    </div>
+</div>
+
+</body>
+</html>

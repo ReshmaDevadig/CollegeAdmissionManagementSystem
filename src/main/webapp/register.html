@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        /* Page background and font */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0; /* light orange background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Form container */
+        form {
+            background-color: #ffedae; /* soft orange */
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(255, 165, 0, 0.5);
+            width: 350px;
+        }
+
+        /* Heading */
+        h2 {
+            text-align: center;
+            color: #ff6600; /* bright orange */
+            margin-bottom: 25px;
+        }
+
+        /* Labels and inputs */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #ff6600;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"] {
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ffa500; /* orange border */
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        /* Submit button */
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff8533; /* darker orange on hover */
+        }
+    </style>
+</head>
+<body>
+
+<form action="registerStudent" method="post">
+    <h2>Student Registration</h2>
+    
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    
+    <label for="marks">Marks:</label>
+    <input type="number" id="marks" name="marks" required>
+    
+    <label for="coursePref">Preferred Course:</label>
+    <input type="text" id="coursePref" name="coursePref" required>
+    
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
